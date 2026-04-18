@@ -1,0 +1,210 @@
+{
+  "state_path": "/Users/bytedance/libra/state/storage_state.json",
+  "output_dir": "/Users/bytedance/libra/outputs",
+  "default_url": "https://libra-sg.tiktok-row.net/libra/flight/71854025/report/main?category=important",
+  "groups": {
+    "search_lt": {
+      "group_name": "【Search-Core】搜索活跃天//Search Active Days(CUPED, 可变现)",
+      "group_aliases": [
+        "【search-core】搜索活跃天//search active days(cuped, 可变现)",
+        "搜索活跃天"
+      ],
+      "group_search_terms": [
+        "【Search-Core】搜索活跃天//Search Active Days(CUPED, 可变现)"
+      ],
+      "group_id": "7012143",
+      "dimensions": {
+        "region": {
+          "ui_aliases": ["region(Search)", "region", "地区", "国家", "国家/地区"],
+          "default_value": "GB",
+          "allowed_values": ["GB", "IE", "DE", "FR", "IT", "ES", "JP"]
+        }
+      },
+      "metrics": {
+        "search_30s_days_last_30_day": {
+          "header_aliases": [
+            "(last_30_day)30s手搜活跃天（可变现）",
+            "(last_30_day)30s Manual Search Days Per User",
+            "last_30_day)30s手搜活跃天",
+            "last_30_day)30s manual search days per user"
+          ],
+          "required_tokens": ["last_30_day", "30s"]
+        }
+      },
+      "default_metric_keys": ["search_30s_days_last_30_day"]
+    },
+    "eintent_lt": {
+      "group_name": "【TT Ecom Search】Ecom 30s First Search//电商30s手搜指标(CUPED)_进组不出组_双ID",
+      "group_aliases": [
+        "【tt ecom search】ecom 30s first search//电商30s手搜指标(cuped)_进组不出组_双id",
+        "电商30s手搜指标"
+      ],
+      "group_search_terms": [
+        "【TT Ecom Search】Ecom 30s First Search//电商30s手搜指标(CUPED)_进组不出组_双ID"
+      ],
+      "group_id": "7050915",
+      "dimensions": {
+        "region": {
+          "ui_aliases": ["region(Search)", "region", "地区", "国家", "国家/地区"],
+          "default_value": "GB",
+          "allowed_values": ["GB", "IE", "DE", "FR", "IT", "ES", "JP"]
+        }
+      },
+      "metrics": {
+        "eintent_outmall_ecom30s_searchdays_last_30_day": {
+          "header_aliases": ["Last 30-day OutMallEcom30sSearchDays"],
+          "required_tokens": ["last 30-day", "outmallecom30ssearchdays"]
+        }
+      },
+      "default_metric_keys": ["eintent_outmall_ecom30s_searchdays_last_30_day"]
+    },
+    "prod_card_coverage": {
+      "group_name": "[DS验证] TT Ecom Search - Outside Mall Core Trading Metrics by card type // 商城外分卡片类型核心交易指标",
+      "group_aliases": [
+        "[ds验证] tt ecom search - outside mall core trading metrics by card type // 商城外分卡片类型核心交易指标",
+        "商城外分卡片类型核心交易指标",
+        "Outside Mall Core Trading Metrics by card type"
+      ],
+      "group_search_terms": [
+        "[DS验证] TT Ecom Search - Outside Mall Core Trading Metrics by card type // 商城外分卡片类型核心交易指标"
+      ],
+      "dimensions": {
+        "country_code": {
+          "ui_aliases": ["country_code", "country code", "国家", "国家/地区", "地区"],
+          "default_value": "GB",
+          "allowed_values": ["GB", "IE", "DE", "FR", "IT", "ES", "JP"]
+        }
+      },
+      "metrics": {
+        "ecom_coverage": {
+          "header_aliases": [
+            "电商结果PV覆盖率 ecom coverage",
+            "ecom coverage",
+            "电商结果PV覆盖率"
+          ],
+          "required_tokens": ["ecom", "coverage"]
+        },
+        "prod_card_first_screen_coverage": {
+          "header_aliases": [
+            "商品卡首屏覆盖率",
+            "商品卡 首屏 覆盖率"
+          ],
+          "required_tokens": ["商品卡", "首屏", "覆盖率"]
+        },
+        "ecom_video_coverage": {
+          "header_aliases": [
+            "电商视频覆盖率 ecom video coverage",
+            "ecom video coverage",
+            "电商视频覆盖率"
+          ],
+          "required_tokens": ["ecom", "video", "coverage"]
+        },
+        "ecom_live_coverage": {
+          "header_aliases": [
+            "电商直播覆盖率 ecom live coverage",
+            "ecom live coverage",
+            "电商直播覆盖率"
+          ],
+          "required_tokens": ["ecom", "live", "coverage"]
+        },
+        "shop_card_coverage": {
+          "header_aliases": [
+            "店铺卡覆盖率",
+            "店铺卡 覆盖率"
+          ],
+          "required_tokens": ["店铺卡", "覆盖率"]
+        },
+        "prod_card_coverage": {
+          "header_aliases": [
+            "商品卡覆盖率 prod card coverage",
+            "prod card coverage",
+            "商品卡覆盖率"
+          ],
+          "required_tokens": ["prod", "card", "coverage"]
+        }
+      },
+      "default_metric_keys": ["prod_card_coverage"]
+    },
+    "search_full_scene_gmv_dau": {
+      "group_name": "[DS验证] TT Ecom Search - Search Trading Metrics (Full Scene CUPED) // 搜索全场景交易指标",
+      "group_aliases": [
+        "[ds验证] tt ecom search - search trading metrics (full scene cuped) // 搜索全场景交易指标",
+        "搜索全场景交易指标",
+        "Search Trading Metrics (Full Scene CUPED)"
+      ],
+      "group_search_terms": [
+        "[DS验证] TT Ecom Search - Search Trading Metrics (Full Scene CUPED) // 搜索全场景交易指标"
+      ],
+      "group_id": "7053688",
+      "dimensions": {
+        "country_code": {
+          "ui_aliases": ["country_code", "country code", "国家", "国家/地区", "地区"],
+          "default_value": "GB",
+          "allowed_values": ["GB", "IE", "DE", "FR", "IT", "ES", "JP"]
+        }
+      },
+      "metrics": {
+        "gmv_dau": {
+          "header_aliases": [
+            "GMV/DAU"
+          ],
+          "required_tokens": ["gmv", "dau"]
+        }
+      },
+      "default_metric_keys": ["gmv_dau"]
+    },
+    "search_full_scene_multi_dimension_14d": {
+      "group_name": "[DS验证]【14D】Trading Metrics - Full Scene Multi-dimension Cuped-14D搜索交易指标-全场景多维cuped",
+      "group_aliases": [
+        "[ds验证]【14d】trading metrics - full scene multi-dimension cuped-14d搜索交易指标-全场景多维cuped",
+        "14D搜索交易指标-全场景多维cuped",
+        "Trading Metrics - Full Scene Multi-dimension Cuped"
+      ],
+      "group_search_terms": [
+        "[DS验证]【14D】Trading Metrics - Full Scene Multi-dimension Cuped-14D搜索交易指标-全场景多维cuped"
+      ],
+      "group_id": "7060427",
+      "dimensions": {
+        "region_group": {
+          "ui_aliases": ["region_group", "Region Group", "地区分组"],
+          "default_value": "GB",
+          "allowed_values": ["GB", "EU5"]
+        },
+        "RegionxEnterFrom": {
+          "ui_aliases": ["RegionxEnterFrom", "region_group_enter_from", "Enter From", "来源"],
+          "default_value": "GB_out_mall",
+          "allowed_values": ["GB_out_mall", "GB_mall", "EU5_out_mall", "EU5_mall"]
+        },
+        "RegionxChannel": {
+          "ui_aliases": ["RegionxChannel", "region_group_channel", "Channel", "渠道"],
+          "default_value": "GB_综搜",
+          "allowed_values": ["GB_综搜", "GB_商品垂搜", "EU5_综搜", "EU5_商品垂搜"]
+        }
+      },
+      "metrics": {
+        "gmv_dau_14d": {
+          "header_aliases": [
+            "Last 14-day GMV/DAU | GMV/DAU",
+            "GMV/DAU"
+          ],
+          "required_tokens": ["14-day", "gmv", "dau"]
+        },
+        "main_order_dau_14d": {
+          "header_aliases": [
+            "Last 14-day Main Order/DAU | Main Order/DAU",
+            "Main Order/DAU"
+          ],
+          "required_tokens": ["14-day", "main order", "dau"]
+        },
+        "paydays_dau_14d": {
+          "header_aliases": [
+            "Last 14-day PayDays/DAU | PayDays/DAU",
+            "PayDays/DAU"
+          ],
+          "required_tokens": ["14-day", "paydays", "dau"]
+        }
+      },
+      "default_metric_keys": ["gmv_dau_14d", "main_order_dau_14d", "paydays_dau_14d"]
+    }
+  }
+}
